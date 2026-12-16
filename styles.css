@@ -9,6 +9,7 @@
 }
 
 * { box-sizing: border-box; }
+html { overflow-x: clip; }
 body { margin: 0; font-family: "Segoe UI", Inter, ui-sans-serif, system-ui, sans-serif; }
 a { text-decoration: none; }
 ::selection { color: var(--forest); background: var(--sage); }
@@ -38,7 +39,7 @@ a { text-decoration: none; }
 .art-orbit { position: absolute; border: 1px solid rgba(194,214,200,.16); border-radius: 50%; }
 .orbit-one { inset: -9% -7% 9% 7%; transform: rotate(-28deg); }
 .orbit-two { inset: 6% -10% -4% 9%; transform: rotate(28deg); }
-.floating-note { position: absolute; z-index: 11; right: -1rem; bottom: 12%; display: flex; align-items: center; gap: .7rem; border: 1px solid rgba(255,255,255,.14); border-radius: 1rem; padding: .75rem 1rem; background: rgba(18,32,26,.94); box-shadow: 0 12px 35px rgba(0,0,0,.25); }
+.floating-note { position: absolute; z-index: 11; right: 0; bottom: -6%; display: flex; align-items: center; gap: .7rem; border: 1px solid rgba(255,255,255,.14); border-radius: 1rem; padding: .75rem 1rem; background: rgba(18,32,26,.94); box-shadow: 0 12px 35px rgba(0,0,0,.25); }
 .floating-note strong, .floating-note small { display: block; }
 .floating-note strong { font-size: .76rem; }
 .floating-note small { margin-top: .15rem; color: #9aafa1; font-size: .65rem; }
@@ -89,7 +90,7 @@ a { text-decoration: none; }
   .hero { padding-top: 4.25rem; }
   .hero-art { margin-top: .5rem; }
   .profile-card { min-height: 24rem; }
-  .floating-note { right: -.25rem; }
+  .floating-note { right: 0; bottom: -5%; }
   .timeline { margin-top: .3rem; }
   .contact-row strong { overflow-wrap: anywhere; }
 }
